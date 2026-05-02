@@ -1,0 +1,26 @@
+endpoints:
+  metadata: "https://www.netflix.com/api/shakti/mre/pathEvaluator"
+  manifest: "https://www.netflix.com/nq/msl_v1/cadmium/pbo_manifests/%5E1.0.0/router"
+  license: "https://www.netflix.com/nq/msl_v1/cadmium/pbo_licenses/%5E1.0.0/router"
+
+profiles:
+  video:
+    - "playready-h264mpl30-dash"
+    - "playready-h264hpl30-dash"
+    - "playready-h264hpl31-dash"
+    - "playready-h264hpl40-dash"
+  audio:
+    - "heaac-2-dash"
+    - "heaac-2hq-dash"
+    - "playready-h264hpl30-dash"
+    - "ddplus-2.0-dash"
+    - "ddplus-5.1-dash"
+    - "ddplus-5.1hq-dash"
+    - "ddplus-atmos-dash"
+    - "dd-5.1-dash"
+
+esn_map:
+  default: "NFCDIE-03-{device_id}"
+  chrome: "NFCDCH-02-{device_id}"
+
+certificate: ""

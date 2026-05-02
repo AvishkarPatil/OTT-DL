@@ -1,0 +1,24 @@
+endpoints:
+  lookup: "https://uts-api.itunes.apple.com/uts/v3/shelves"
+  search: "https://uts-api.itunes.apple.com/uts/v3/canvases/Search/search"
+  title: "https://uts-api.itunes.apple.com/uts/v3/movies/{id}"
+  show: "https://uts-api.itunes.apple.com/uts/v3/shows/{id}"
+  season: "https://uts-api.itunes.apple.com/uts/v3/shows/{show_id}/seasons/{season_id}/episodes"
+  manifest: "https://play-edge.itunes.apple.com/WebObjects/MZPlayLocal.woa/hls/subscription/{id}"
+  license: "https://play.itunes.apple.com/WebObjects/MZPlay.woa/wa/acquireWebPlaybackLicense"
+
+storefront_map:
+  us: "143441"
+  gb: "143444"
+  de: "143443"
+  au: "143460"
+  ca: "143455"
+  in: "143467"
+  jp: "143462"
+  fr: "143442"
+  it: "143450"
+  br: "143503"
+  mx: "143468"
+
+default_storefront: "143441"
+default_language: "en-US"

@@ -1,0 +1,21 @@
+endpoints:
+  login: "https://api.hotstar.com/in/aadhar/v2/firetv/in/users/logincode/verify"
+  refresh: "https://api.hotstar.com/in/aadhar/v2/firetv/in/users/refresh-token"
+  tv_title: "https://api.hotstar.com/o/v1/multi/get/content"
+  manifest: "https://api.hotstar.com/play/v1/playback/content/{content_id}"
+  search: "https://api.hotstar.com/s/v1/scout"
+  content: "https://api.hotstar.com/o/v1/page/collection?eid=content_collection_{content_id}"
+
+device:
+  device_id: "device_id_placeholder"
+  platform: "firetv"
+  os: "Android"
+  os_version: "8.1.0"
+  app_name: "FLAVOR_WEB"
+  app_version: "23.07.11.5"
+  x_country_code: "IN"
+
+headers:
+  x-country-code: "IN"
+  x-platform-code: "PCTV"
+  hotstarauth: ""

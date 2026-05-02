@@ -1,0 +1,67 @@
+# Sessions
+*.session
+*.session-shm
+*.session-wal
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv
+config.yml
+
+# Binaries
+binaries/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Cookies
+cookies/
+*.txt
+
+# CDM Devices
+devices/
+*.wvd
+*.prd
+
+# Downloads & Temp
+downloads/
+temp/
+*.mp4
+*.m4a
+*.eac3
+*.aac
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

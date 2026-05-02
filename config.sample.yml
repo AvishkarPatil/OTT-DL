@@ -1,0 +1,102 @@
+# ============================================================
+# OTT-DL Configuration — Sample
+# Copy this to config.yml and fill in your values
+# ============================================================
+
+bot:
+  token: "YOUR_BOT_TOKEN"
+  api_id: 123456
+  api_hash: "YOUR_API_HASH"
+  log_channel: -1001234567890
+  owner_ids: [123456789]
+
+# --- Local CDM Devices ---
+cdm:
+  default: "your_default_device"
+  AMZN: "your_amzn_device"
+  NF: "your_nf_device"
+  HS: "your_hs_device"
+  ATVP: "your_atvp_device"
+
+# --- Remote CDM APIs ---
+cdm_api:
+  - name: "widevine_api"
+    host: "http://your-api-host.com/wv"
+    key: "YOUR_API_KEY"
+    device: "l3"
+    type: "WIDEVINE"
+    system_id: 8159
+    security_level: 3
+
+  - name: "playready_api"
+    host: "http://your-api-host.com/playready"
+    key: "YOUR_API_KEY"
+    device: "sl3k"
+    type: "PLAYREADY"
+    system_id: 0
+    security_level: 3000
+
+# --- Per-Service DRM Preference ---
+drm_system:
+  default: "widevine"
+  AMZN: "playready"
+  NF: "playready"
+  HS: "widevine"
+  ATVP: "widevine"
+
+# --- Service Credentials ---
+credentials:
+  NF: "email@example.com:password"
+
+# --- Directories ---
+directories:
+  downloads: "downloads"
+  temp: "temp"
+  cache: "cache"
+  cookies: "cookies"
+  devices: "devices"
+  binaries: "binaries"
+  logs: "logs"
+
+# --- Upload Settings ---
+upload:
+  default: "telegram"           # telegram | gdrive
+  rclone_remote: "gdrive"
+  gdrive_folder_id: ""
+
+# --- Key Vaults ---
+key_vaults:
+  - type: "local"
+    name: "Local"
+    path: "{data_dir}/key_store.db"
+
+  - type: "httpapi"
+    name: "vault"
+    host: ""
+    password: ""
+
+# --- Downloaders ---
+downloaders:
+  default: "requests"
+  aria2c:
+    file_allocation: "prealloc"
+  n_m3u8dl_re: {}
+
+# --- HTTP Headers ---
+headers:
+  User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+
+# --- Output Template ---
+output_template:
+  movies: "{title}.{year}.{quality}.{source}.WEB-DL.{audio}.{codec}-{tag}"
+  series: "{title}.{season_episode}.{episode_name}.{quality}.{source}.WEB-DL.{audio}.{codec}-{tag}"
+  audio_movies: "{title} ({year}) Org {source} Untouched {audio_codec} {channels} {bitrate}Kbps {language} Audio ~ {tag}"
+  audio_series: "{title} S{season}E{episode} Org {source} Untouched {audio_codec} {channels} {bitrate}Kbps {language} Audio ~ {tag}"
+  audio_folder: "{title} ({year}) S{season} Org {source} Untouched {audio_codec} {channels} {bitrate}Kbps {language} Audio ~ {tag}"
+
+# --- General ---
+tag: "YourTag"
+decrypter: "mp4decrypt"         # mp4decrypt | packager
+
+# --- Proxies ---
+proxies: {}
